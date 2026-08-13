@@ -118,7 +118,7 @@
 	
 	}
 	
-	// Add ability to add SVG to Wordpress Media Library
+	// Add ability to upload SVG to Wordpress Media Library
 	function cc_mime_types($mimes) {
 		$mimes['svg'] = 'image/svg+xml';
 		return $mimes;
