@@ -1,0 +1,1582 @@
+{
+    "key": "group_64aed1bca971b",
+    "title": "Homepage",
+    "fields": [
+        {
+            "key": "field_64aed1bcf1464",
+            "label": "Banner",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_64aed1fff1467",
+            "label": "Background Image",
+            "name": "banner_background_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_6a399852f8a56",
+            "label": "Mobile Background Image",
+            "name": "banner_mobile_background_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "allow_in_bindings": 1,
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_682f3d4a0a001",
+            "label": "Banner Annotation",
+            "name": "banner_annotation",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Eyebrow \/ pre-headline label that sits below the banner H1",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_64aed1e5f1465",
+            "label": "Banner Headline",
+            "name": "banner_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a002",
+            "label": "Banner Phone Button Label",
+            "name": "banner_phone_button_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text shown before the phone number on the phone CTA button (e.g. \"CALL\"). Leave blank to show just the phone number.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a003",
+            "label": "Banner Online Form Button Label",
+            "name": "banner_online_form_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Label for the outline CTA button next to the phone button (e.g. \"Online Form\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a004",
+            "label": "Banner Online Form Button URL",
+            "name": "banner_online_form_url",
+            "aria-label": "",
+            "type": "page_link",
+            "instructions": "Page the online form button links to. Defaults to \/contact-us\/ if left empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "page"
+            ],
+            "post_status": "",
+            "taxonomy": "",
+            "allow_archives": 1,
+            "multiple": 0,
+            "allow_null": 1
+        },
+        {
+            "key": "field_682f3d4a0a010",
+            "label": "Awards",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a011",
+            "label": "Awards Annotation",
+            "name": "awards_annotation",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Eyebrow \/ pre-headline label for the Awards section (e.g. \"Your Goals Are Our Top Priority\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a012",
+            "label": "Awards Copy",
+            "name": "awards_copy",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Short copy paragraph that sits below the Awards annotation.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 4,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_682f3d4a0a013",
+            "label": "Overflow Cards",
+            "name": "overflow_cards",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Three feature cards that overflow up from the Awards section into the banner. Recommended: 3 rows.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 3,
+            "collapsed": "",
+            "button_label": "Add Card",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a014",
+                    "label": "Card Icon",
+                    "name": "card_icon",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "",
+                    "preview_size": "medium",
+                    "parent_repeater": "field_682f3d4a0a013"
+                },
+                {
+                    "key": "field_682f3d4a0a015",
+                    "label": "Card Title",
+                    "name": "card_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_682f3d4a0a013"
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a020",
+            "label": "Why Hire",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a021",
+            "label": "Why Hire Headline",
+            "name": "why_hire_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Large H2 shown in the left column of the Why Hire section (e.g. \"Why Hire Daily Aljian for Your Litigation Needs in California\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a022",
+            "label": "Why Hire Annotation",
+            "name": "why_hire_annotation",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Eyebrow text shown above the body copy in the right column (e.g. \"We don't win unless you win.\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a023",
+            "label": "Why Hire Copy",
+            "name": "why_hire_copy",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Body paragraph that sits below the Why Hire annotation in the right column.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 6,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_682f3d4a0a024",
+            "label": "Why Hire Watermark",
+            "name": "why_hire_watermark",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Decorative background watermark image (e.g. the DA monogram) shown behind the Why Hire content.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_682f3d4a0a030",
+            "label": "Notable Cases",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a031",
+            "label": "Notable Cases Headline",
+            "name": "notable_cases_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Section headline shown above the Notable Cases slider (e.g. \"Notable Cases with Exemplary Results\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a032",
+            "label": "Notable Cases",
+            "name": "notable_cases",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add a row for each Case Result you want to feature in the slider. Drag to reorder. Each row references one Case Result post; the category, title, and excerpt are pulled from that post automatically.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Case",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a033",
+                    "label": "Case Result",
+                    "name": "case_result",
+                    "aria-label": "",
+                    "type": "post_object",
+                    "instructions": "Select the Case Result post to feature in this slot.",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "post_type": [
+                        "results"
+                    ],
+                    "post_status": [
+                        "publish"
+                    ],
+                    "taxonomy": "",
+                    "return_format": "object",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 1,
+                    "parent_repeater": "field_682f3d4a0a032",
+                    "bidirectional_target": []
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a040",
+            "label": "About",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a041",
+            "label": "About Image",
+            "name": "about_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Photo shown in the left column of the About section (team \/ firm imagery).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_682f3d4a0a042",
+            "label": "About Headline",
+            "name": "about_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Section headline shown in the right column (e.g. \"About Daily Aljian & Our Firm's Philosophy\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a043",
+            "label": "About Copy",
+            "name": "about_copy",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Body paragraph shown beneath the About headline.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "allow_in_bindings": 0,
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 1,
+            "delay": 0
+        },
+        {
+            "key": "field_682f3d4a0a044",
+            "label": "About Callout",
+            "name": "about_callout",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Highlighted callout block (gold left border) shown below the About copy. Use formatting to emphasize key phrases.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_682f3d4a0a045",
+            "label": "About Columns",
+            "name": "about_columns",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Three-column copy row beneath the About section. Limited to a maximum of 3 columns.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 3,
+            "collapsed": "",
+            "button_label": "Add Column",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a046",
+                    "label": "Column Title",
+                    "name": "column_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_682f3d4a0a045"
+                },
+                {
+                    "key": "field_682f3d4a0a047",
+                    "label": "Column Copy",
+                    "name": "column_copy",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "allow_in_bindings": 0,
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 1,
+                    "delay": 0,
+                    "parent_repeater": "field_682f3d4a0a045"
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a050",
+            "label": "Attorneys",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a051",
+            "label": "Attorneys Headline",
+            "name": "attorneys_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Section headline shown above the Attorneys slider (e.g. \"Meet Our Attorneys\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a052",
+            "label": "Attorneys",
+            "name": "attorneys",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add a row for each Attorney to feature in the slider. Drag to reorder. The headshot, name, position (Title field), and excerpt are pulled from the linked Attorney post automatically.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Attorney",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a053",
+                    "label": "Attorney",
+                    "name": "attorney",
+                    "aria-label": "",
+                    "type": "post_object",
+                    "instructions": "Select the Attorney post to feature in this slot.",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "post_type": [
+                        "attorneys"
+                    ],
+                    "post_status": [
+                        "publish"
+                    ],
+                    "taxonomy": "",
+                    "return_format": "object",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 1,
+                    "parent_repeater": "field_682f3d4a0a052",
+                    "bidirectional_target": []
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a060",
+            "label": "Testimonial",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a061",
+            "label": "Testimonial Body",
+            "name": "testimonial_body",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "The body of the featured testimonial quote shown beneath the five-star rating.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 5,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_682f3d4a0a062",
+            "label": "Testimonial Name",
+            "name": "testimonial_name",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Name of the person being quoted (e.g. \"Jim Pawell\"). Rendered in uppercase.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a070",
+            "label": "Practice Areas",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a071",
+            "label": "Practice Areas Headline",
+            "name": "practice_areas_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Centered section headline shown above the practice area grid (e.g. \"Our Practice Areas\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a072",
+            "label": "Practice Areas Intro",
+            "name": "practice_areas_intro",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Centered body paragraph shown beneath the Practice Areas headline.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 5,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_682f3d4a0a073",
+            "label": "Practice Areas",
+            "name": "practice_areas",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add one row per practice area card. Each card renders as a clickable link to the linked page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_682f3d4a0a074",
+            "button_label": "Add Practice Area",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a074",
+                    "label": "Card Title",
+                    "name": "card_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Practice area name (e.g. \"Business Litigation\").",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_682f3d4a0a073"
+                },
+                {
+                    "key": "field_682f3d4a0a075",
+                    "label": "Card Copy",
+                    "name": "card_copy",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Short description of this practice area shown beneath the title.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 5,
+                    "placeholder": "",
+                    "new_lines": "",
+                    "parent_repeater": "field_682f3d4a0a073"
+                },
+                {
+                    "key": "field_682f3d4a0a076",
+                    "label": "Card Link",
+                    "name": "card_link",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "Where this card links to. The Link Text you enter here is used as the title attribute on the card's anchor tag.",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "parent_repeater": "field_682f3d4a0a073"
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a080",
+            "label": "Areas Served",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a081",
+            "label": "Areas Image",
+            "name": "areas_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Map or visual shown in the left column of the Areas Served section.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_682f3d4a0a082",
+            "label": "Areas Headline",
+            "name": "areas_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Section headline (e.g. \"Areas Served\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a083",
+            "label": "Areas Intro",
+            "name": "areas_intro",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Intro paragraph shown beneath the Areas Served headline.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 5,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_682f3d4a0a084",
+            "label": "Areas List",
+            "name": "areas_list",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Area",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a085",
+                    "label": "Area Name",
+                    "name": "area_name",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_682f3d4a0a084"
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a090",
+            "label": "Getting Started",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a091",
+            "label": "Getting Started Headline",
+            "name": "getting_started_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Headline shown in the left column (e.g. \"Getting Started with Daily Aljian\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a092",
+            "label": "Getting Started Copy",
+            "name": "getting_started_copy",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Body copy shown beneath the headline. Separate paragraphs with a blank line.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 8,
+            "placeholder": "",
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_682f3d4a0a093",
+            "label": "Phone Button Label",
+            "name": "getting_started_phone_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text shown before the phone number on the phone CTA button (e.g. \"CALL\"). Leave blank to show just the phone number.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a094",
+            "label": "Online Form Button Label",
+            "name": "getting_started_form_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Label for the outline online-form button (e.g. \"Online Form\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a095",
+            "label": "Online Form Button URL",
+            "name": "getting_started_form_url",
+            "aria-label": "",
+            "type": "page_link",
+            "instructions": "Page the online form button links to. Defaults to \/contact-us\/ if left empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "page"
+            ],
+            "post_status": "",
+            "taxonomy": "",
+            "allow_archives": 1,
+            "multiple": 0,
+            "allow_null": 1
+        },
+        {
+            "key": "field_682f3d4a0a096",
+            "label": "Getting Started Cards",
+            "name": "getting_started_cards",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Stacked cards shown in the right column. Limited to 3 cards maximum.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 3,
+            "collapsed": "",
+            "button_label": "Add Card",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a097",
+                    "label": "Card Title",
+                    "name": "card_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_682f3d4a0a096"
+                },
+                {
+                    "key": "field_682f3d4a0a098",
+                    "label": "Card Copy",
+                    "name": "card_copy",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 5,
+                    "placeholder": "",
+                    "new_lines": "",
+                    "parent_repeater": "field_682f3d4a0a096"
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a0a0",
+            "label": "FAQs",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a0a1",
+            "label": "FAQs Headline",
+            "name": "faqs_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Centered headline shown above the FAQ list (e.g. \"FAQs About Employment Litigation Law\").",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a0a2",
+            "label": "FAQs",
+            "name": "faqs",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_682f3d4a0a0a3",
+            "button_label": "Add FAQ",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_682f3d4a0a0a3",
+                    "label": "FAQ Question",
+                    "name": "faq_question",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_682f3d4a0a0a2"
+                },
+                {
+                    "key": "field_682f3d4a0a0a4",
+                    "label": "FAQ Answer",
+                    "name": "faq_answer",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 1,
+                    "delay": 0,
+                    "parent_repeater": "field_682f3d4a0a0a2"
+                }
+            ]
+        },
+        {
+            "key": "field_682f3d4a0a0c0",
+            "label": "Pre-Footer CTA",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_682f3d4a0a0c1",
+            "label": "Override Pre-Footer CTA",
+            "name": "override_cta",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Turn on to use the per-page CTA fields below instead of the site-wide defaults from CORE Site Setup.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Use page-specific CTA content",
+            "default_value": 0,
+            "ui": 1,
+            "ui_on_text": "Override",
+            "ui_off_text": "Use Default"
+        },
+        {
+            "key": "field_682f3d4a0a0c2",
+            "label": "CTA Eyebrow",
+            "name": "cta_eyebrow_override",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Small uppercase label shown above the CTA headline.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_682f3d4a0a0c1",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a0c3",
+            "label": "CTA Headline",
+            "name": "cta_headline_override",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main CTA headline for this page.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_682f3d4a0a0c1",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a0c4",
+            "label": "CTA Copy",
+            "name": "cta_copy_override",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Body copy shown beneath the CTA headline. Separate paragraphs with a blank line.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_682f3d4a0a0c1",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 6,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_682f3d4a0a0c5",
+            "label": "CTA Phone Button Label",
+            "name": "cta_phone_label_override",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text shown before the phone number on the CTA phone button (e.g. \"CALL\").",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_682f3d4a0a0c1",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_682f3d4a0a0c6",
+            "label": "CTA Form Shortcode",
+            "name": "cta_form_shortcode_override",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Gravity Form shortcode embedded in the right column (e.g. [gravityform id=\"1\" title=\"false\" description=\"false\"]). Leave blank to hide the form column.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_682f3d4a0a0c1",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "front-page.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content"
+    ],
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1782159463
+}
